@@ -1,0 +1,206 @@
+
+
+@media (max-width:1280px){
+
+    .full{
+        grid-template-columns: 100px 1fr;
+    }
+
+   
+.sidebar .side_head,
+.sidebar p{
+    display: none;
+}
+
+.sidebar ul li{
+    font-size: 0;
+    text-align: center;
+    padding: 15px 0;
+}
+
+.sidebar ul li i{
+    font-size: 20px;
+    margin: 0;
+}
+
+    .container .cards{
+        grid-template-columns: repeat(3 ,1fr);
+    }
+
+
+    .container .cards h2{
+        font-size: 30px;
+    }
+
+    .container .active{
+        grid-template-columns: 1fr;
+    }
+
+    .left{
+        grid-column: 1;
+        grid-row: auto;
+        overflow-x: auto;
+    }
+
+    .active .left table{
+        min-width: 900px;
+    }
+
+    .active .top,
+    .active .bottom{
+        grid-column: 1;
+    }
+
+   .container .footer{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+}
+.start{
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.up{
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.down{
+    grid-column: 2;
+    grid-row: 1;
+}
+.end{
+    grid-column: 2;
+    grid-row: 2;
+}
+    .end .credit-container{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================
+   شاشة التابلت والموبايل 780px
+========================= */
+
+@media (max-width:780px){
+
+    .full{
+        grid-template-columns: 1fr;
+    }
+    .sidebar{
+        display: none;
+    }
+   
+    .container{
+        padding: 10px;
+    }
+
+    .container .header{
+        flex-direction: column;
+        gap: 20px;
+        align-items: flex-start;
+    }
+
+    .header .sider_left{
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .header .sider_left .lable{
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .container .cards{
+        grid-template-columns: 1fr;
+    }
+
+    .container .cards .card:last-child{
+        grid-column: auto;
+    }
+
+    .container .cards .card{
+        padding: 20px;
+    }
+
+    .container .cards h2{
+        font-size: 26px;
+    }
+
+    .container .active{
+        grid-template-columns: 1fr;
+    }
+
+    .active .top,
+    .active .bottom,
+    .left{
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .active .top .top_div{
+        flex-direction: column;
+        gap: 15px;
+    }
+.bottom .bot_container{
+    grid-template-columns: repeat(2,1fr);
+}
+
+    .left{
+        overflow-x: auto;
+        padding: 15px;
+    }
+
+    .active .left table{
+        min-width: 600px;
+    }
+
+    .container .footer{
+        grid-template-columns: 1fr;
+    }
+
+    .start,
+    .up,
+    .down,
+    .end{
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    .up .up_container{
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .down .down_cont{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .end .credit-container{
+        align-items: center;
+    }
+
+    .end .credit-container .credit{
+        width: 100%;
+       
+    }
+
+    .end .credit h2{
+        font-size: 22px;
+    }
+
+    .end .credit .credit_bottom p{
+        font-size: 14px;
+    }
+
+}
